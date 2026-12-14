@@ -5,7 +5,7 @@ interface LoveMessageProps {
 const paragraphs = [
   {
     delay: 2,
-    content: <strong className="font-serif text-lg sm:text-xl md:text-2xl tracking-wide">Happy Rose Day, Nafisa <span className="animate-name-glow">❤️</span></strong>,
+    content: <strong className="font-serif text-lg sm:text-xl md:text-2xl tracking-wide">Hey, my Sani <span className="animate-name-glow">❤️</span></strong>,
     isTitle: true,
   },
   {
@@ -74,7 +74,7 @@ const LoveMessage = ({ started }: LoveMessageProps) => {
         className="font-sans text-sm sm:text-base tracking-[0.15em] mt-2 animate-text-reveal text-muted-foreground font-light"
         style={{ animationDelay: "12s" }}
       >
-        (ღˇ◡ˇ)♥ 𝙁𝙖𝙝𝙪𝙪 ♥ℒᵒᵛᵉᵧₒᵤ♥
+        (ღˇ◡ˇ)♥ 𝙁𝙖𝙝ad ♥ℒᵒᵛᵉᵧₒᵤ♥
       </p>
     </div>
   );
